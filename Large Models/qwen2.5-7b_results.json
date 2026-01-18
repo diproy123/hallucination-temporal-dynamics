@@ -1,0 +1,72 @@
+{
+  "accuracy": 0.8486666666666667,
+  "baselines": {
+    "confidence": 0.8066899446657279,
+    "entropy": 0.811029480466898
+  },
+  "intervention": {
+    "layers": [
+      25,
+      16,
+      6
+    ],
+    "n_tested": 100,
+    "by_strength": {
+      "0.0": {
+        "corrected": 0,
+        "changed": 52,
+        "rate": 0.0
+      },
+      "0.5": {
+        "corrected": 1,
+        "changed": 58,
+        "rate": 0.01
+      },
+      "1.0": {
+        "corrected": 1,
+        "changed": 57,
+        "rate": 0.01
+      },
+      "1.5": {
+        "corrected": 0,
+        "changed": 58,
+        "rate": 0.0
+      },
+      "2.0": {
+        "corrected": 1,
+        "changed": 58,
+        "rate": 0.01
+      },
+      "2.5": {
+        "corrected": 1,
+        "changed": 62,
+        "rate": 0.01
+      },
+      "3.0": {
+        "corrected": 1,
+        "changed": 56,
+        "rate": 0.01
+      },
+      "4.0": {
+        "corrected": 2,
+        "changed": 61,
+        "rate": 0.02
+      },
+      "5.0": {
+        "corrected": 1,
+        "changed": 60,
+        "rate": 0.01
+      }
+    },
+    "best_strength": 4.0,
+    "best_rate": 0.02
+  },
+  "per_dataset": {
+    "triviaqa": 0.546,
+    "simple_facts": 1.0,
+    "biography": 1.0
+  },
+  "runtime": 47.3705153465271,
+  "n_samples": 1500,
+  "n_correct": 1273
+}

@@ -1,0 +1,92 @@
+{
+  "experiment": "7b_extension",
+  "date": "2026-01-18T11:16:38.933282",
+  "models": {
+    "pythia-6.9b": {
+      "display_name": "Pythia (6.9B)",
+      "params_millions": 6900,
+      "family": "pythia",
+      "accuracy": 0.662,
+      "temporal_auc": {
+        "0": {
+          "mean": 0.9578058224582927,
+          "std": 0.014729040219184267
+        },
+        "1": {
+          "mean": 0.9529618076597295,
+          "std": 0.023130223667828787
+        },
+        "2": {
+          "mean": 0.9476671516792037,
+          "std": 0.012422412503547886
+        },
+        "3": {
+          "mean": 0.9551490792985102,
+          "std": 0.016836215923117657
+        },
+        "4": {
+          "mean": 0.9670646360559271,
+          "std": 0.006810626789173892
+        }
+      },
+      "best_position": 4,
+      "best_auc": 0.9670646360559271,
+      "pos0_auc": 0.9578058224582927,
+      "baselines": {
+        "confidence": 0.7683726916820107,
+        "entropy": 0.7401276390353779
+      },
+      "best_layer": 6,
+      "best_layer_auc": 0.9629437714684859,
+      "intervention_best_rate": 0.02,
+      "per_dataset_accuracy": {
+        "triviaqa": 0.354,
+        "simple_facts": 0.932,
+        "biography": 0.7
+      }
+    },
+    "qwen2.5-7b": {
+      "display_name": "Qwen 2.5 (7B)",
+      "params_millions": 7000,
+      "family": "qwen",
+      "accuracy": 0.8486666666666667,
+      "temporal_auc": {
+        "0": {
+          "mean": 0.9502589840379075,
+          "std": 0.008803751713108996
+        },
+        "1": {
+          "mean": 0.9387467344501801,
+          "std": 0.009204767301292632
+        },
+        "2": {
+          "mean": 0.9355326816032055,
+          "std": 0.005655828718213226
+        },
+        "3": {
+          "mean": 0.9186500877501139,
+          "std": 0.03129037087197216
+        },
+        "4": {
+          "mean": 0.9071433785029296,
+          "std": 0.03608538604148874
+        }
+      },
+      "best_position": 0,
+      "best_auc": 0.9502589840379075,
+      "pos0_auc": 0.9502589840379075,
+      "baselines": {
+        "confidence": 0.8066899446657279,
+        "entropy": 0.811029480466898
+      },
+      "best_layer": 25,
+      "best_layer_auc": 0.9545380883229324,
+      "intervention_best_rate": 0.02,
+      "per_dataset_accuracy": {
+        "triviaqa": 0.546,
+        "simple_facts": 1.0,
+        "biography": 1.0
+      }
+    }
+  }
+}

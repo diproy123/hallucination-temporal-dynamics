@@ -1,0 +1,3 @@
+Model,Params(M),Acc,Pos-0,Best AUC,Best Pos,Best BL,Δ,Interv%,Pattern
+Pythia (6.9B),6900,66.2%,0.958,0.967,4,0.768,+0.199,2.0%,↑ late peak
+Qwen 2.5 (7B),7000,84.9%,0.950,0.950,0,0.811,+0.139,2.0%,↓ pos-0 peak

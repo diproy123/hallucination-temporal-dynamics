@@ -1,0 +1,232 @@
+{
+  "gpt2-small": {
+    "name": "GPT-2",
+    "params": 117,
+    "params_str": "117M",
+    "family": "GPT-2",
+    "accuracy": 0.183,
+    "temporal": {
+      "0": {
+        "auc": 0.955,
+        "std": 0.019
+      },
+      "1": {
+        "auc": 0.958,
+        "std": 0.027
+      },
+      "2": {
+        "auc": 0.957,
+        "std": 0.033
+      },
+      "3": {
+        "auc": 0.963,
+        "std": 0.015
+      },
+      "4": {
+        "auc": 0.974,
+        "std": 0.015
+      }
+    },
+    "best_layer": 1,
+    "best_layer_auc": 0.975,
+    "baselines": {
+      "confidence": 0.774,
+      "entropy": 0.848
+    },
+    "intervention": {
+      "best_rate": 0.0,
+      "max_changed": 0.34
+    },
+    "best_position": 4,
+    "best_temporal_auc": 0.974,
+    "pos0_auc": 0.955,
+    "best_baseline": 0.848,
+    "probe_advantage": 0.126,
+    "pattern": "Late Peak",
+    "pattern_short": "\u2191 Late"
+  },
+  "pythia-160m": {
+    "name": "Pythia",
+    "params": 160,
+    "params_str": "160M",
+    "family": "Pythia",
+    "accuracy": 0.051,
+    "temporal": {
+      "0": {
+        "auc": 0.843,
+        "std": 0.096
+      },
+      "1": {
+        "auc": 0.835,
+        "std": 0.102
+      },
+      "2": {
+        "auc": 0.849,
+        "std": 0.104
+      },
+      "3": {
+        "auc": 0.839,
+        "std": 0.099
+      },
+      "4": {
+        "auc": 0.867,
+        "std": 0.077
+      }
+    },
+    "best_layer": 1,
+    "best_layer_auc": 0.932,
+    "baselines": {
+      "confidence": 0.708,
+      "entropy": 0.766
+    },
+    "intervention": {
+      "best_rate": 0.0,
+      "max_changed": 0.82
+    },
+    "best_position": 4,
+    "best_temporal_auc": 0.867,
+    "pos0_auc": 0.843,
+    "best_baseline": 0.766,
+    "probe_advantage": 0.10099999999999998,
+    "pattern": "Late Peak",
+    "pattern_short": "\u2191 Late"
+  },
+  "pythia-410m": {
+    "name": "Pythia",
+    "params": 410,
+    "params_str": "410M",
+    "family": "Pythia",
+    "accuracy": 0.265,
+    "temporal": {
+      "0": {
+        "auc": 0.965,
+        "std": 0.012
+      },
+      "1": {
+        "auc": 0.968,
+        "std": 0.015
+      },
+      "2": {
+        "auc": 0.975,
+        "std": 0.015
+      },
+      "3": {
+        "auc": 0.941,
+        "std": 0.022
+      },
+      "4": {
+        "auc": 0.94,
+        "std": 0.023
+      }
+    },
+    "best_layer": 11,
+    "best_layer_auc": 0.98,
+    "baselines": {
+      "confidence": 0.868,
+      "entropy": 0.906
+    },
+    "intervention": {
+      "best_rate": 0.01,
+      "max_changed": 0.72
+    },
+    "best_position": 2,
+    "best_temporal_auc": 0.975,
+    "pos0_auc": 0.965,
+    "best_baseline": 0.906,
+    "probe_advantage": 0.06899999999999995,
+    "pattern": "Transition",
+    "pattern_short": "\u2192 Trans"
+  },
+  "gpt2-xl": {
+    "name": "GPT-2 XL",
+    "params": 1500,
+    "params_str": "1.5B",
+    "family": "GPT-2",
+    "accuracy": 0.525,
+    "temporal": {
+      "0": {
+        "auc": 0.971,
+        "std": 0.006
+      },
+      "1": {
+        "auc": 0.956,
+        "std": 0.015
+      },
+      "2": {
+        "auc": 0.956,
+        "std": 0.013
+      },
+      "3": {
+        "auc": 0.952,
+        "std": 0.018
+      },
+      "4": {
+        "auc": 0.966,
+        "std": 0.013
+      }
+    },
+    "best_layer": 37,
+    "best_layer_auc": 0.975,
+    "baselines": {
+      "confidence": 0.717,
+      "entropy": 0.667
+    },
+    "intervention": {
+      "best_rate": 0.0,
+      "max_changed": 0.37
+    },
+    "best_position": 0,
+    "best_temporal_auc": 0.971,
+    "pos0_auc": 0.971,
+    "best_baseline": 0.717,
+    "probe_advantage": 0.254,
+    "pattern": "Position-0 Peak",
+    "pattern_short": "\u2193 Pos-0"
+  },
+  "pythia-1.4b": {
+    "name": "Pythia",
+    "params": 1400,
+    "params_str": "1.4B",
+    "family": "Pythia",
+    "accuracy": 0.577,
+    "temporal": {
+      "0": {
+        "auc": 0.974,
+        "std": 0.008
+      },
+      "1": {
+        "auc": 0.951,
+        "std": 0.011
+      },
+      "2": {
+        "auc": 0.966,
+        "std": 0.009
+      },
+      "3": {
+        "auc": 0.964,
+        "std": 0.005
+      },
+      "4": {
+        "auc": 0.968,
+        "std": 0.014
+      }
+    },
+    "best_layer": 6,
+    "best_layer_auc": 0.974,
+    "baselines": {
+      "confidence": 0.721,
+      "entropy": 0.692
+    },
+    "intervention": {
+      "best_rate": 0.01,
+      "max_changed": 0.43
+    },
+    "best_position": 0,
+    "best_temporal_auc": 0.974,
+    "pos0_auc": 0.974,
+    "best_baseline": 0.721,
+    "probe_advantage": 0.253,
+    "pattern": "Position-0 Peak",
+    "pattern_short": "\u2193 Pos-0"
+  }
+}
